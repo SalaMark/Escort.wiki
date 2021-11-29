@@ -1,1 +1,2 @@
-ER DIAGRAM REWORKED 1.png
+ER DIAGRAM CURRENT 
+![ER](https://ibb.co/kHh0rGz)
