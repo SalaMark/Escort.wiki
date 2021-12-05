@@ -10,7 +10,7 @@ BELÉPÉS
 
 REGISZTRÁCIÓ
 
-https://github.com/SalaMark/Escort/blob/c6eb8daae175c9df0ba60a4361e53168b8addbb7/WIKI_images/Regisztr%C3%A1ci%C3%B3%20-Escortos.png
+![](https://github.com/SalaMark/Escort/blob/c6eb8daae175c9df0ba60a4361e53168b8addbb7/WIKI_images/Regisztr%C3%A1ci%C3%B3%20-Escortos.png)
 
 NAPTÁR
 
